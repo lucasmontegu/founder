@@ -48,6 +48,9 @@ librería del proyecto. El criterio de la casa está en `plugins/founder/referen
 
 ## Actualizar
 
+Si una versión nueva agrega dependencias, Claude Code no las instala al actualizar: instala cada
+una con `claude plugin install <nombre>@lucasmontegu`, o desinstala y vuelve a instalar `founder`.
+
 `scripts/bump.sh` sube cada fuente a su último commit e imprime el enlace de comparación. Revisa el
 diff, sube `version` en `plugins/founder/.claude-plugin/plugin.json`, haz push. Quien tenga el plugin
 recibe el cambio al actualizar el marketplace.
