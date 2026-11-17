@@ -103,7 +103,8 @@ Lo que sí haces, en orden:
 2. **Sesión:** `vercel whoami`. Si no hay sesión, la persona corre `vercel login`. Si no tiene
    cuenta, pregúntale antes de crear una con `vercel signup`; crear una cuenta es decisión suya.
 3. **Conexión:** comprueba que la dirección sea exactamente `https://mcp.vercel.com`. La persona
-   escribe `/mcp`, elige `vercel` y autoriza en su navegador. Explícale antes que esa conexión
+   escribe `/mcp` solo, sin nada más (escribir `/mcp vercel` da error), busca `vercel` en la lista
+   que se abre, elige iniciar sesión y autoriza en su navegador. Explícale antes que esa conexión
    actúa con los permisos de su cuenta de Vercel.
 4. **Comprobación:** con la conexión autorizada, busca algo en la documentación de Vercel y pide la
    lista de equipos de la cuenta. Si las dos cosas responden, está lista. Si las herramientas no
