@@ -27,20 +27,56 @@ es cada herramienta: revisas, explicas en una línea para qué sirve, pides perm
 7. Instala solo lo que hace falta para empezar. Lo que depende del proyecto se instala cuando el
    proyecto lo pida.
 
+## Primero: en qué sistema estás
+
+Detecta el sistema operativo antes de cualquier otra cosa (`uname -s`; si no existe, es Windows) y
+díselo a la persona en una línea: "Veo que usas Windows, te guío con los pasos para Windows".
+Todo lo que sigue se adapta a ese sistema: los comandos, dónde hacer clic y cómo se llama cada
+cosa. Nunca muestres pasos de otro sistema.
+
+- **macOS:** revisa si hay Homebrew (`brew --version`). Si no hay, usa los instaladores oficiales
+  de cada herramienta en vez de instalar Homebrew por tu cuenta.
+- **Windows:** usa `winget`, que ya viene con Windows 10 y 11. Si estás dentro de WSL, trátalo como
+  Linux y dilo.
+- **Linux:** detecta la distribución (`/etc/os-release`) y usa su gestor de paquetes.
+
+Cuando un comando pida la contraseña de la computadora o permisos de administrador, lo corre la
+persona: dile cuál es, qué va a ver y espera a que confirme.
+
 ## Qué revisar
 
-Detecta primero el sistema operativo. Los comandos de abajo son para macOS con Homebrew; en otro
-sistema usa el instalador oficial de cada herramienta y dilo.
+| Pieza | Para qué sirve | Cómo comprobar |
+|---|---|---|
+| Node 22 o superior | Hace funcionar varias herramientas | `node --version` |
+| Git | Guarda el historial del proyecto | `git --version` |
+| GitHub | Respalda el código en la nube | `gh auth status` |
+| Vercel | Publica el sistema en internet | `vercel --version`, `vercel whoami` |
+| Conexión de Vercel | Permite ver proyectos y registros desde aquí | Aparece autorizada en `/mcp` |
+| Bun | Lo necesita el complemento de Vercel | `bun --version` |
+| Engram 3 o superior | Memoria entre sesiones | `engram version` |
 
-| Pieza | Para qué sirve | Cómo comprobar | Cómo dejarla lista |
+## Cómo dejar lista cada pieza
+
+| Pieza | macOS | Windows | Linux |
 |---|---|---|---|
-| Node 22 o superior | Hace funcionar varias herramientas | `node --version` | `brew install node` |
-| Git | Guarda el historial del proyecto | `git --version` | `brew install git` |
-| GitHub | Respalda el código en la nube | `gh auth status` | `brew install gh`, luego la persona corre `gh auth login` |
-| Vercel | Publica el sistema en internet | `vercel --version`, `vercel whoami` | `npm i -g vercel@latest`, luego la persona corre `vercel login` |
-| Conexión de Vercel | Permite ver proyectos y registros desde aquí | Aparece autorizada en `/mcp` | La persona la autoriza desde `/mcp` |
-| Bun | Lo necesita el complemento de Vercel | `bun --version` | `npm i -g bun` |
-| Engram 3 o superior | Memoria entre sesiones | `engram version` | `brew install gentleman-programming/tap/engram` (o `brew upgrade engram`), luego `engram setup claude-code` |
+| Node | `brew install node`, o el instalador de nodejs.org | `winget install OpenJS.NodeJS.LTS` | El gestor de la distribución si trae la versión 22 o superior; si no, las instrucciones de nodejs.org |
+| Git | `brew install git` | `winget install Git.Git` | `sudo apt install git` o el equivalente de la distribución |
+| GitHub CLI | `brew install gh` | `winget install GitHub.cli` | Las instrucciones de cli.github.com para la distribución |
+| Vercel | `npm i -g vercel@latest` | igual | igual |
+| Bun | `npm i -g bun` | igual | igual |
+| Engram | `brew install gentleman-programming/tap/engram` | El instalador o binario para Windows de su página de versiones | Homebrew si está instalado; si no, el binario de su página de versiones |
+
+Después de instalar:
+
+- **GitHub:** la persona corre `gh auth login` y sigue los pasos en su navegador.
+- **Vercel:** la persona corre `vercel login`; la conexión se autoriza una vez desde `/mcp`.
+- **Engram:** corre `engram setup claude-code` para conectarlo.
+- En Windows, después de instalar con `winget` suele hacer falta cerrar y volver a abrir la
+  terminal para que el programa nuevo se reconozca. Avísalo.
+
+Antes de dar un paso que no está en estas tablas (otra distribución, un instalador que cambió),
+abre la documentación oficial de esa herramienta y sigue lo que diga hoy. No improvises comandos de
+instalación.
 
 Notas:
 
