@@ -1,0 +1,192 @@
+{
+  "name": "lucasmontegu",
+  "owner": {
+    "name": "Lucas Montegu",
+    "url": "https://github.com/lucasmontegu"
+  },
+  "metadata": {
+    "description": "Mi stack por defecto para Claude Code: un plugin, todas las skills elegidas y fijadas a un commit revisado."
+  },
+  "plugins": [
+    {
+      "name": "founder",
+      "source": "./plugins/founder",
+      "description": "Describe el sistema que necesita tu negocio y Fundador lo construye contigo: entiende, propone con costos, crea, construye por partes y publica.",
+      "category": "development"
+    },
+    {
+      "name": "agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills",
+        "sha": "39b723ceebf81474d0557c1fecd01eddab585563"
+      },
+      "description": "Lifecycle spec → plan → build → test → review → ship (Addy Osmani).",
+      "license": "MIT",
+      "category": "core"
+    },
+    {
+      "name": "better-t-stack",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/AmanVarshney01/create-better-t-stack.git",
+        "path": "plugin",
+        "sha": "1e61ee7de0d6335dcca259d7758535eec7e1ee43"
+      },
+      "description": "Crea proyectos TypeScript con un stack validado (MCP + skills).",
+      "license": "MIT",
+      "category": "core"
+    },
+    {
+      "name": "engram",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Gentleman-Programming/engram.git",
+        "path": "plugin/claude-code",
+        "sha": "3574363289cbe234aab0b92824fb8b0ae1042616"
+      },
+      "description": "Memoria persistente entre sesiones. Requiere el binario engram.",
+      "license": "MIT",
+      "category": "core"
+    },
+    {
+      "name": "vercel-plugin",
+      "source": {
+        "source": "github",
+        "repo": "vercel/vercel-plugin",
+        "sha": "836453c674f5671448b1552e01e6ae26545d904d"
+      },
+      "description": "Vercel: Next.js, AI SDK, despliegue.",
+      "license": "Apache-2.0",
+      "category": "platform"
+    },
+    {
+      "name": "cloudflare",
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/skills",
+        "sha": "5108325ecceabc899c761e07aa617b09c02445ee"
+      },
+      "description": "Cloudflare: Workers, Durable Objects, Agents SDK, wrangler.",
+      "license": "Apache-2.0",
+      "category": "platform"
+    },
+    {
+      "name": "better-auth",
+      "source": {
+        "source": "github",
+        "repo": "better-auth/skills",
+        "sha": "20c9e88a5c007461a703f1c213572b073196113e"
+      },
+      "strict": false,
+      "skills": [
+        "./better-auth/create-auth",
+        "./better-auth/best-practices",
+        "./better-auth/emailAndPassword",
+        "./better-auth/organization",
+        "./better-auth/twoFactor"
+      ],
+      "description": "Skills oficiales de Better Auth.",
+      "category": "auth"
+    },
+    {
+      "name": "vercel-web",
+      "source": {
+        "source": "github",
+        "repo": "vercel-labs/agent-skills",
+        "sha": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/react-best-practices",
+        "./skills/composition-patterns",
+        "./skills/web-design-guidelines",
+        "./skills/react-view-transitions"
+      ],
+      "description": "React y diseño web según Vercel Engineering.",
+      "category": "frontend"
+    },
+    {
+      "name": "shadcn",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shadcn/ui.git",
+        "path": "skills",
+        "sha": "968d8cb9dc42ae5d52e8fd356cf84596ec832a26"
+      },
+      "strict": false,
+      "skills": [
+        "./shadcn"
+      ],
+      "description": "Skill oficial de shadcn/ui.",
+      "license": "MIT",
+      "category": "frontend"
+    },
+    {
+      "name": "emil-design",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills",
+        "sha": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+      },
+      "strict": false,
+      "skills": [
+        "./skills/emil-design-eng",
+        "./skills/animate",
+        "./skills/review-animations",
+        "./skills/animation-performance"
+      ],
+      "description": "Pulido de interfaz y animación (Emil Kowalski).",
+      "license": "MIT",
+      "category": "frontend"
+    },
+    {
+      "name": "insecure-defaults",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/insecure-defaults",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      },
+      "description": "Seguridad (Trail of Bits): insecure-defaults.",
+      "license": "CC-BY-SA-4.0",
+      "category": "security"
+    },
+    {
+      "name": "sharp-edges",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/sharp-edges",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      },
+      "description": "Seguridad (Trail of Bits): sharp-edges.",
+      "license": "CC-BY-SA-4.0",
+      "category": "security"
+    },
+    {
+      "name": "differential-review",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/differential-review",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      },
+      "description": "Seguridad (Trail of Bits): differential-review.",
+      "license": "CC-BY-SA-4.0",
+      "category": "security"
+    },
+    {
+      "name": "supply-chain-risk-auditor",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/supply-chain-risk-auditor",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      },
+      "description": "Seguridad (Trail of Bits): supply-chain-risk-auditor.",
+      "license": "CC-BY-SA-4.0",
+      "category": "security"
+    }
+  ]
+}
