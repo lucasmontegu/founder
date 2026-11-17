@@ -1,8 +1,8 @@
 ---
 name: design-direction
 description: >-
-  Define un diseño propio para cada cliente antes de construir cualquier pantalla, y lo aplica a
-  través del sistema de componentes. Úsalo al empezar la interfaz de un proyecto, al elegir
+  Define la marca y el diseño propios de cada cliente antes de construir cualquier pantalla, los
+  deja escritos en BRAND.md y DESIGN.md, y los aplica a través del sistema de componentes. Úsalo al empezar la interfaz de un proyecto, al elegir
   tipografías, colores o librería de componentes, y cuando algo "se ve genérico" o "parece hecho
   por IA". Se activa con "diseño", "cómo se va a ver", "colores", "tipografía", "landing", "look
   and feel", "se ve genérico".
@@ -69,7 +69,24 @@ Cómo mostrarla:
 Pregunta cuál le resuena más y qué cambiaría. Puede mezclar: "la tipografía del primero con el
 color del segundo" es una respuesta válida. Con eso escribes la dirección final.
 
-## 3. Escribe `DESIGN.md` en la raíz del proyecto
+## 3. Escribe `BRAND.md` y `DESIGN.md` en la raíz del proyecto
+
+Siempre los dos, en todo proyecto con interfaz, por pequeño que sea. Son lo que mantiene el
+resultado consistente entre sesiones y entre agentes: quien construya o revise una pantalla los lee
+antes de empezar. Si ya existen, actualízalos en vez de reescribirlos.
+
+### `BRAND.md` — quién es el negocio y cómo habla
+
+- **Qué es y para quién:** el negocio en dos frases y quién lo usa.
+- **Personalidad:** las tres palabras que dio la persona, cada una con lo que significa en la práctica.
+- **Voz:** cómo trata a la gente (tú o usted), nivel de formalidad, y tres ejemplos de frases bien
+  escritas junto a su versión mal escrita.
+- **Palabras propias:** cómo llama el negocio a sus cosas (orden, visita, cliente, presupuesto).
+  Esos términos se usan igual en toda la interfaz.
+- **Marca:** nombre, logo y sus usos, colores de marca si existen, y qué no hacer con ellos.
+- **Referencias:** los sitios que le gustan y el que no, con el porqué.
+
+### `DESIGN.md` — cómo se ve
 
 Corto, concreto, con valores reales. Nada de adjetivos sin número.
 
@@ -84,8 +101,7 @@ Corto, concreto, con valores reales. Nada de adjetivos sin número.
   números, una forma de ilustrar estados vacíos, un patrón de marca). Uno, no cinco.
 - **Lo que no va:** qué recursos quedan prohibidos en este proyecto.
 
-Registra también qué camino eligió y qué referencias dio. Confirma la dirección final en lenguaje
-simple y espera su sí.
+Registra también qué camino eligió. Confirma los dos archivos en lenguaje simple y espera su sí.
 
 ## 4. Elige una sola librería de componentes
 
@@ -104,6 +120,7 @@ el registro de ReUI cuando está configurado. Si un componente de ReUI es de pag
 
 ## 5. Aplica el diseño en el sistema, no pantalla por pantalla
 
+- Los textos de la interfaz siguen la voz y las palabras de `BRAND.md`.
 - Los valores de `DESIGN.md` van a las variables del tema (colores, radios, tipografías). Los
   componentes los heredan; ninguno lleva colores o tamaños escritos a mano.
 - Carga las tipografías elegidas de verdad. Si el proyecto sigue con la tipografía que venía por
@@ -114,5 +131,5 @@ el registro de ReUI cuando está configurado. Si un componente de ReUI es de pag
 ## 6. Revisa antes de mostrar
 
 Pasa `interface-review` sobre cada pantalla nueva y corrige lo que encuentre. Comprueba contra
-"Lo que no va" de `DESIGN.md`, y contra el nivel de calidad de `reference/taste.md`. Si la pantalla podría ser de cualquier
+`BRAND.md`, contra "Lo que no va" de `DESIGN.md`, y contra el nivel de calidad de `reference/taste.md`. Si la pantalla podría ser de cualquier
 otro negocio cambiándole el logo, no está terminada.

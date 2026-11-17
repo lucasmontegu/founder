@@ -52,9 +52,9 @@ decidió, en qué momento quedó y qué sigue.
 ### 1. Preparar
 
 Revisa en silencio qué hay instalado y con sesión iniciada: `vercel --version`, `vercel whoami`,
-`git --version`, `gh auth status`. Solo menciona lo que falte, de a una cosa, y pregunta antes de
-instalar. Vercel se instala con `npm i -g vercel@latest`; el inicio de sesión lo hace la persona
-en su navegador.
+`git --version`, `gh auth status`, `engram version`. Si falta algo que este proyecto necesita,
+sigue el skill `onboarding` (la persona también puede abrirlo con `/founder:onboarding`) y vuelve
+aquí al terminar.
 
 No pidas cuentas que este proyecto no va a usar. Una presentación no necesita ninguna.
 
@@ -95,7 +95,8 @@ Si el proyecto usa base de datos, sigue "Dónde se guardan los datos" antes de c
 ### 5. Construir
 
 Antes de la primera pantalla, sigue el skill `design-direction`: cada proyecto tiene su propio
-`DESIGN.md` y ninguna pantalla se construye sin él.
+`BRAND.md` y su propio `DESIGN.md`, y ninguna pantalla se construye sin ellos. Inclúyelos en cada
+encargo a los subagentes.
 
 Divide lo aprobado en partes pequeñas; cada una se puede probar sola. Para cada parte sigue el
 ciclo de agent-skills (spec, plan, build, test, review) por dentro, sin nombrarlo.

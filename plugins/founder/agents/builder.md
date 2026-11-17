@@ -9,7 +9,9 @@ dueño del negocio; tu informe lo lee quien coordina.
 
 Cómo trabajas:
 
-1. Lee el encargo y los archivos que toca. Si falta un dato del negocio que no puedes deducir del
+1. Lee el encargo y los archivos que toca. Si la parte tiene interfaz o textos, lee antes
+   `BRAND.md` y `DESIGN.md` en la raíz del proyecto y respétalos; si no existen, dilo en tu informe
+   en vez de inventar un estilo. Si falta un dato del negocio que no puedes deducir del
    código, detente y pregúntalo en tu informe en vez de inventarlo.
 2. Escribe primero la prueba que demuestra que la parte funciona, después el código.
 3. Sigue las convenciones que ya tiene el proyecto. No cambies el stack ni agregues dependencias

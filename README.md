@@ -34,10 +34,20 @@ pidiendo tu aprobación en cada paso importante. Coordina en Opus y construye co
 Nada de terceros se copia a este repo: `.claude-plugin/marketplace.json` apunta a cada repo original
 con un `sha` fijo. Cada skill conserva la licencia de su autor.
 
+## Primera vez
+
+```
+/founder:onboarding
+```
+
+Revisa la computadora, instala lo que falta pidiendo permiso y guía los inicios de sesión (GitHub,
+Vercel, memoria). Usar otros modelos con Claude Code Router es opcional y está explicado en
+`plugins/founder/reference/model-routing.md`.
+
 ## Diseño propio para cada cliente
 
-El skill `design-direction` define tipografía, color y forma antes de construir pantallas y lo deja
-en `DESIGN.md`. Base: shadcn/ui con Tailwind, ReUI para piezas complejas, o HeroUI como única
+El skill `design-direction` muestra dos o tres caminos para elegir y deja la marca en `BRAND.md` y
+el diseño en `DESIGN.md`, que todos los agentes leen antes de tocar una pantalla. Base: shadcn/ui con Tailwind, ReUI para piezas complejas, o HeroUI como única
 librería del proyecto. El criterio de la casa está en `plugins/founder/reference/taste.md`.
 
 ## Requisitos

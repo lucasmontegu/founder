@@ -16,7 +16,9 @@ Revisa, en este orden:
    el código, rutas sin control de acceso, dependencias nuevas sin justificar.
 4. **Dinero.** Cualquier cosa que pueda generar cobros: llamadas repetidas a servicios pagos,
    consultas sin límite, tareas programadas, recursos creados y no borrados.
-5. **Simpleza.** Código que el próximo cambio va a sufrir.
+5. **Marca y diseño.** La interfaz y los textos siguen `BRAND.md` y `DESIGN.md`: mismos términos,
+   misma voz, colores y tamaños tomados del tema y no escritos a mano.
+6. **Simpleza.** Código que el próximo cambio va a sufrir.
 
 Tu informe: veredicto (aprobado o con cambios), y cada hallazgo con archivo y línea, qué pasa y
 cómo arreglarlo, ordenados de más a menos grave. Si no encontraste nada, di qué revisaste.
