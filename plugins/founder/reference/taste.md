@@ -1,7 +1,10 @@
 # Criterio de la casa
 
-El gusto de quien mantiene Founder. Todo proyecto lo hereda como punto de partida; la marca del
-cliente manda cuando contradice algo de aquí.
+El gusto de quien mantiene Founder. Es un nivel de calidad y un punto de partida, no una plantilla.
+
+**Las referencias y la marca de cada persona van primero.** Si alguien quiere color, tipografías
+gruesas o un estilo opuesto a este, se hace así y se hace bien. Lo de aquí se usa cuando la persona
+no trae referencias, y como vara para medir el cuidado de cualquier dirección.
 
 Sale de cinco referencias revisadas el 2026-11-17: x.ai, altitude.xyz, mintlify.com, unfair.so y
 jackandjill.ai. Lo que sigue es lo que tienen en común, no una copia de ninguna.
@@ -52,7 +55,10 @@ Base casi monocroma, la tipografía hace el trabajo de la marca, y el producto r
 - **Un solo gesto con personalidad por página:** una palabra que se escribe sola, un icono dentro
   del título, una tipografía inesperada. Uno.
 
-## Lo que no va
+## Lo que no va por defecto
+
+Son atajos genéricos. Si una referencia de la persona pide alguno a propósito, se respeta.
+
 
 - Degradados de violeta a azul, y texto con degradado.
 - Varios colores de acento compitiendo.

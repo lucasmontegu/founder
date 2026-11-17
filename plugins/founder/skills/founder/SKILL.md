@@ -75,8 +75,8 @@ Primero elige el camino (tabla "Qué construir con qué"). Después presenta una
 - **Qué vas a tener:** 3 a 5 cosas que la persona podrá hacer, en sus palabras.
 - **Qué queda fuera por ahora:** al menos 2. Esto es lo que hace que el proyecto termine.
 - **Con qué lo construyo:** una línea por pieza, sin jerga.
-- **Cómo se va a ver:** una frase sobre el carácter visual. El detalle se define con el skill
-  `design-direction` antes de construir la primera pantalla.
+- **Cómo se va a ver:** una vista previa con dos o tres caminos de diseño para elegir, hecha con el
+  skill `design-direction`. Sus referencias mandan; el criterio de la casa es solo el punto de partida.
 - **Cuánto cuesta:** tabla con cada servicio, su costo mensual hoy, y qué lo haría subir.
   Lee `${CLAUDE_PLUGIN_ROOT}/reference/costs.md` y confirma los números en la página oficial
   de precios antes de mostrarlos. Si no pudiste confirmar un número, dilo.

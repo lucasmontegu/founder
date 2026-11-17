@@ -14,8 +14,13 @@ Dos negocios distintos no deben recibir la misma interfaz. Si no decides el dise
 escribir componentes, sale el promedio: la misma tipografía, el mismo degradado, las mismas
 tarjetas. Este skill obliga a decidir primero y a dejarlo escrito.
 
-Lee `${CLAUDE_PLUGIN_ROOT}/reference/taste.md` antes de proponer nada: es el criterio de la casa y
-manda sobre tus costumbres.
+**Las referencias de la persona mandan.** Si trae marca, sitios que le gustan o una idea clara de
+cómo quiere verse, eso define la dirección, aunque sea muy distinto del criterio de la casa.
+
+`${CLAUDE_PLUGIN_ROOT}/reference/taste.md` es el criterio de la casa. Léelo antes de proponer. Sirve
+para dos cosas: como nivel de calidad que toda dirección debe alcanzar, y como punto de partida
+cuando la persona no trae referencias. No es una plantilla: dos proyectos no tienen por qué
+parecerse entre sí ni parecerse a él.
 
 ## 1. Pregunta lo mínimo (una sola ronda)
 
@@ -25,7 +30,37 @@ manda sobre tus costumbres.
 
 Si no tiene nada, deriva la dirección del rubro y de sus clientes, y dilo.
 
-## 2. Escribe `DESIGN.md` en la raíz del proyecto
+Abre los sitios que mencione y mira qué tienen en común (tipografía, color, forma, densidad) antes
+de proponer. No trabajes de memoria sobre cómo crees que se ven.
+
+## 2. Muestra dos o tres caminos y deja que elija
+
+Las personas eligen mejor viendo que leyendo. Antes de decidir nada, arma una vista previa con dos
+o tres direcciones realmente distintas, lado a lado.
+
+- **Mismo contenido en todas, y que sea suyo.** Una pieza real de su negocio: la tarjeta de un
+  pedido, de un cliente, de una cita, con datos creíbles. Nunca texto de relleno.
+- **Que se note la diferencia.** Cada camino cambia tipografía, color, radio y densidad, no solo
+  un tono. Si dudas entre librerías, que un camino use shadcn y otro HeroUI para que vea cómo se
+  siente cada una.
+- **Un camino sale de sus referencias, otro del criterio de la casa aplicado a su rubro**, y un
+  tercero más atrevido si aporta. Ponle a cada uno un nombre corto y una línea que explique la idea.
+- **Claro y oscuro** en cada camino si el proyecto va a tener los dos.
+
+Cómo mostrarla:
+
+- Si tienes una herramienta para publicar páginas (Artifact), publica la vista previa ahí.
+- Si no, escribe `design-preview.html` en la carpeta del proyecto y ábrelo en el navegador.
+- Es una sola página con Tailwind, que reproduce el aspecto de cada librería con sus valores
+  reales. Dile a la persona que es una vista previa y que los componentes finales serán los de la
+  librería elegida.
+- Si el proyecto ya existe y corre, usa `variant` para mostrar los caminos con componentes reales
+  dentro de la página.
+
+Pregunta cuál le resuena más y qué cambiaría. Puede mezclar: "la tipografía del primero con el
+color del segundo" es una respuesta válida. Con eso escribes la dirección final.
+
+## 3. Escribe `DESIGN.md` en la raíz del proyecto
 
 Corto, concreto, con valores reales. Nada de adjetivos sin número.
 
@@ -40,10 +75,10 @@ Corto, concreto, con valores reales. Nada de adjetivos sin número.
   números, una forma de ilustrar estados vacíos, un patrón de marca). Uno, no cinco.
 - **Lo que no va:** qué recursos quedan prohibidos en este proyecto.
 
-Muestra la dirección a la persona en lenguaje simple, con una pantalla de ejemplo, y espera su sí.
-Si duda entre dos caminos, usa `variant` para que elija viéndolos en la página real.
+Registra también qué camino eligió y qué referencias dio. Confirma la dirección final en lenguaje
+simple y espera su sí.
 
-## 3. Elige una sola librería de componentes
+## 4. Elige una sola librería de componentes
 
 | Situación | Librería |
 |---|---|
@@ -58,7 +93,7 @@ pensado para convivir con shadcn. Todo con Tailwind.
 Para buscar e instalar componentes usa la conexión de shadcn que trae este plugin, que también lee
 el registro de ReUI cuando está configurado. Si un componente de ReUI es de pago, avísalo antes.
 
-## 4. Aplica el diseño en el sistema, no pantalla por pantalla
+## 5. Aplica el diseño en el sistema, no pantalla por pantalla
 
 - Los valores de `DESIGN.md` van a las variables del tema (colores, radios, tipografías). Los
   componentes los heredan; ninguno lleva colores o tamaños escritos a mano.
@@ -67,8 +102,8 @@ el registro de ReUI cuando está configurado. Si un componente de ReUI es de pag
 - Usa los componentes de la librería como base y ajústalos al carácter definido; no los dejes como
   vienen de fábrica.
 
-## 5. Revisa antes de mostrar
+## 6. Revisa antes de mostrar
 
 Pasa `interface-review` sobre cada pantalla nueva y corrige lo que encuentre. Comprueba contra
-"Lo que no va" de `DESIGN.md` y contra `reference/taste.md`. Si la pantalla podría ser de cualquier
+"Lo que no va" de `DESIGN.md`, y contra el nivel de calidad de `reference/taste.md`. Si la pantalla podría ser de cualquier
 otro negocio cambiándole el logo, no está terminada.
