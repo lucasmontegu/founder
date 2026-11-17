@@ -47,6 +47,15 @@ o tres direcciones realmente distintas, lado a lado.
   tercero más atrevido si aporta. Ponle a cada uno un nombre corto y una línea que explique la idea.
 - **Claro y oscuro** en cada camino si el proyecto va a tener los dos.
 
+Formato de la página:
+
+- Arriba, el nombre del negocio y una frase: es lo mismo visto de varias formas, y se puede mezclar.
+- Los caminos en columnas iguales (una debajo de otra en el celular), cada uno sobre su propio fondo.
+- Encima de cada tarjeta, el nombre del camino y una línea que diga a qué se parece y para quién es.
+- Debajo, cuatro líneas en lenguaje simple: letra, color, forma y librería. Sin vocabulario de diseño.
+- Un control para ver todos los caminos en claro o en oscuro.
+- Al pie, una nota: es una vista previa, los botones no hacen nada y los datos son de ejemplo.
+
 Cómo mostrarla:
 
 - Si tienes una herramienta para publicar páginas (Artifact), publica la vista previa ahí.
