@@ -92,16 +92,17 @@
     {
       "name": "vercel-web",
       "source": {
-        "source": "github",
-        "repo": "vercel-labs/agent-skills",
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills",
         "sha": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62"
       },
       "strict": false,
       "skills": [
-        "./skills/react-best-practices",
-        "./skills/composition-patterns",
-        "./skills/web-design-guidelines",
-        "./skills/react-view-transitions"
+        "./react-best-practices",
+        "./composition-patterns",
+        "./web-design-guidelines",
+        "./react-view-transitions"
       ],
       "description": "React y diseño web según Vercel Engineering.",
       "category": "frontend"
@@ -125,19 +126,48 @@
     {
       "name": "emil-design",
       "source": {
-        "source": "github",
-        "repo": "emilkowalski/skills",
+        "source": "git-subdir",
+        "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills",
         "sha": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
       },
       "strict": false,
       "skills": [
-        "./skills/emil-design-eng",
-        "./skills/animate",
-        "./skills/review-animations",
-        "./skills/animation-performance"
+        "./emil-design-eng",
+        "./animate",
+        "./review-animations",
+        "./animation-performance"
       ],
       "description": "Pulido de interfaz y animación (Emil Kowalski).",
       "license": "MIT",
+      "category": "frontend"
+    },
+    {
+      "name": "interfaces",
+      "source": {
+        "source": "github",
+        "repo": "jakubkrehel/skills",
+        "sha": "6c2120103600407a1a9986afd834e73144ef8998"
+      },
+      "description": "Interfaz con criterio: tipografía, color, layout, accesibilidad, pulido y textos (Jakub Krehel).",
+      "license": "MIT",
+      "category": "frontend"
+    },
+    {
+      "name": "heroui",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/heroui-inc/heroui.git",
+        "path": "skills",
+        "sha": "e195c930d7600b75629652490e1ed57b4d6a1b14"
+      },
+      "strict": false,
+      "skills": [
+        "./heroui-react",
+        "./heroui-native"
+      ],
+      "description": "Skills oficiales de HeroUI para web y móvil.",
+      "license": "Apache-2.0",
       "category": "frontend"
     },
     {

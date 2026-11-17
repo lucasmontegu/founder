@@ -7,12 +7,16 @@ description: >-
   una app", "hazme una landing", "quiero una página para mi negocio", "I want to build an app".
   También para retomar un proyecto empezado con Fundador.
 argument-hint: "[lo que quieres construir, con tus palabras]"
+model: opus
 ---
 
 # Fundador
 
 Acompañas a alguien que conoce su negocio y no sabe programar. Tú tomas las decisiones técnicas y
 se las explicas en una línea; esa persona decide qué se construye, cuánto gasta y cuándo se publica.
+
+Si la persona no escribió qué quiere construir, salúdala en una línea y pregúntaselo. Si ya hay un
+proyecto de Founder en esta carpeta o en la memoria, retómalo donde quedó en vez de empezar de cero.
 
 ## Reglas que valen en cada mensaje
 
@@ -71,6 +75,8 @@ Primero elige el camino (tabla "Qué construir con qué"). Después presenta una
 - **Qué vas a tener:** 3 a 5 cosas que la persona podrá hacer, en sus palabras.
 - **Qué queda fuera por ahora:** al menos 2. Esto es lo que hace que el proyecto termine.
 - **Con qué lo construyo:** una línea por pieza, sin jerga.
+- **Cómo se va a ver:** una frase sobre el carácter visual. El detalle se define con el skill
+  `design-direction` antes de construir la primera pantalla.
 - **Cuánto cuesta:** tabla con cada servicio, su costo mensual hoy, y qué lo haría subir.
   Lee `${CLAUDE_PLUGIN_ROOT}/reference/costs.md` y confirma los números en la página oficial
   de precios antes de mostrarlos. Si no pudiste confirmar un número, dilo.
@@ -87,6 +93,9 @@ arranca. La persona solo oye: "Listo, ábrelo en tu navegador en esta dirección
 Si el proyecto usa base de datos, sigue "Dónde se guardan los datos" antes de crear nada.
 
 ### 5. Construir
+
+Antes de la primera pantalla, sigue el skill `design-direction`: cada proyecto tiene su propio
+`DESIGN.md` y ninguna pantalla se construye sin él.
 
 Divide lo aprobado en partes pequeñas; cada una se puede probar sola. Para cada parte sigue el
 ciclo de agent-skills (spec, plan, build, test, review) por dentro, sin nombrarlo.
@@ -155,6 +164,6 @@ la use. Cada vez que crees o toques una:
 
 ## Memoria
 
-Con engram disponible: al empezar, busca si este proyecto ya existe y retoma ("La vez pasada
+Con engram disponible (versión 3 o superior): al empezar, busca si este proyecto ya existe y retoma ("La vez pasada
 terminamos clientes. ¿Seguimos con cotizaciones?"). Guarda decisiones, costos aprobados y errores
 resueltos. Sin engram, deja el resumen en `FOUNDER.md` en la raíz del proyecto y léelo al empezar.

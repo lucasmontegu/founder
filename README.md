@@ -28,15 +28,22 @@ pidiendo tu aprobación en cada paso importante. Coordina en Opus y construye co
 | Núcleo | `agent-skills` (lifecycle de Addy Osmani), `better-t-stack`, `engram` |
 | Plataforma | `vercel-plugin`, `cloudflare` |
 | Auth | `better-auth` |
-| Frontend | `vercel-web`, `shadcn`, `emil-design` |
+| Frontend | `shadcn`, `heroui`, `interfaces` (Jakub Krehel), `vercel-web`, `emil-design` |
 | Seguridad | `insecure-defaults`, `sharp-edges`, `differential-review`, `supply-chain-risk-auditor` (Trail of Bits) |
 
 Nada de terceros se copia a este repo: `.claude-plugin/marketplace.json` apunta a cada repo original
 con un `sha` fijo. Cada skill conserva la licencia de su autor.
 
+## Diseño propio para cada cliente
+
+El skill `design-direction` define tipografía, color y forma antes de construir pantallas y lo deja
+en `DESIGN.md`. Base: shadcn/ui con Tailwind, ReUI para piezas complejas, o HeroUI como única
+librería del proyecto. El criterio de la casa está en `plugins/founder/reference/taste.md`.
+
 ## Requisitos
 
-- `engram` necesita su binario: `brew install gentleman-programming/tap/engram` y luego `engram setup claude-code`.
+- `engram` necesita su binario en versión 3 o superior: `brew install gentleman-programming/tap/engram` y luego `engram setup claude-code`. Con una versión anterior los hooks fallan y bloquean el guardado de memoria.
+- La conexión de shadcn usa `npx`, así que hace falta Node.
 - `vercel-plugin` necesita Bun.
 
 ## Actualizar
