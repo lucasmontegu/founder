@@ -15,7 +15,8 @@ es cada herramienta: revisas, explicas en una línea para qué sirve, pides perm
 ## Reglas
 
 1. **Revisa primero, en silencio.** Corre todas las comprobaciones antes de decir nada. No pidas
-   instalar algo que ya está.
+   instalar algo que ya está. Si un programa avisa que hay una versión más nueva, cuéntalo como
+   pendiente y ofrece actualizarlo.
 2. **Muestra una lista corta** con lo que está listo y lo que falta, en lenguaje simple.
 3. **Una cosa a la vez, y pregunta antes de instalar cada una.** Di qué es, para qué sirve y si
    cuesta algo.
@@ -51,7 +52,7 @@ persona: dile cuál es, qué va a ver y espera a que confirme.
 | Git | Guarda el historial del proyecto | `git --version` |
 | GitHub | Respalda el código en la nube | `gh auth status` |
 | Vercel | Publica el sistema en internet | `vercel --version`, `vercel whoami` |
-| Conexión de Vercel | Permite ver proyectos y registros desde aquí | Aparece autorizada en `/mcp` |
+| Conexión de Vercel | Permite ver y gestionar proyectos y registros desde aquí | Aparece conectada en `/mcp` |
 | Bun | Lo necesita el complemento de Vercel | `bun --version` |
 | Engram 3 o superior | Memoria entre sesiones | `engram version` |
 
@@ -101,5 +102,7 @@ recién empieza: Founder ya reparte el trabajo entre un modelo que coordina y ot
 
 - Vuelve a correr las comprobaciones y muestra la lista final: qué quedó listo, qué quedó
   pendiente y por qué.
+- No des por hecha una conexión porque la persona diga que la autorizó: comprueba su estado. Si
+  sigue sin conectar, dilo y explica que puede verse recién en una sesión nueva.
 - Dile que los cambios se ven al abrir una sesión nueva.
 - Cierra con el siguiente paso: "Cuando quieras, escribe `/founder` y cuéntame qué quieres construir".

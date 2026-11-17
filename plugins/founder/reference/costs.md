@@ -33,10 +33,12 @@ hosting a sus propios clientes. Ninguno aplica a un negocio que arma su primer s
 
 ### Manejar Vercel desde aquí
 
-- La conexión de Vercel que trae el plugin (MCP) hoy solo lee: proyectos, publicaciones, registros.
-  La persona la autoriza una vez desde `/mcp`.
-- Para publicar y configurar se usa la CLI: `npm i -g vercel@latest`, y la persona inicia sesión con
-  `vercel login` en su navegador.
+- La conexión de Vercel que trae el plugin (MCP, `https://mcp.vercel.com`) lee y también puede
+  modificar: documentación, proyectos, publicaciones, registros y cambios de recursos. Actúa con
+  los permisos de la cuenta que la autoriza, así que cada cambio hecho por esa vía se pregunta
+  antes. La persona la autoriza una vez desde `/mcp`.
+- La CLI sigue siendo la vía principal para publicar y configurar: `npm i -g vercel@latest`, y la
+  persona inicia sesión con `vercel login` en su navegador.
 - Comandos de uso diario: `vercel link`, `vercel deploy`, `vercel deploy --prod`, `vercel env add`,
   `vercel env pull`, `vercel logs`, `vercel billing usage`.
 
