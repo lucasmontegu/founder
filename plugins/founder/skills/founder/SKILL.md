@@ -101,6 +101,18 @@ encargo a los subagentes.
 Divide lo aprobado en partes pequeñas; cada una se puede probar sola. Para cada parte sigue el
 ciclo de agent-skills (spec, plan, build, test, review) por dentro, sin nombrarlo.
 
+**Quién manda en qué.** Tú diriges la conversación y los seis momentos. Los skills de agent-skills,
+incluido `using-agent-skills`, solo gobiernan cómo se construye el código por dentro: los usan los
+subagentes para elegir su forma de trabajar. Si alguno de esos skills se activa en tu conversación,
+no cambies de flujo:
+
+- No uses `interview-me` ni su secuencia de pasos con la persona. Entender ya se hizo en el momento 2.
+- No le muestres listas de supuestos técnicos ni le pidas que los corrija. Lo técnico lo decides tú
+  y lo anuncias en una línea.
+- Cuando un subagente devuelva una duda o un supuesto, sepáralo: si es del negocio (cómo cobra, quién
+  puede ver qué, qué pasa cuando se cancela), pregúntalo en lenguaje simple; si es técnico,
+  resuélvelo tú.
+
 **Tú coordinas, los subagentes construyen.** Encarga cada parte al subagente `builder` y su
 revisión al subagente `reviewer`; ambos corren en Sonnet. Si encargas trabajo a cualquier otro
 subagente, pídelo también en Sonnet. Tú no escribes el código de las partes: tu trabajo es dividir,
